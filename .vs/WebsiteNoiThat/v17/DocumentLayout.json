@@ -1,0 +1,912 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\WebsiteNoiThat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\product\\detailproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\product\\detailproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\news\\show.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\news\\show.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\categoryproduct\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\categoryproduct\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\cart\\historycart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\cart\\historycart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\cart\\payby.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\cart\\payby.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\cart\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\cart\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\cart\\deleteerror.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\cart\\deleteerror.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\product\\catekorea.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\product\\catekorea.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\product\\catehavana.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\product\\catehavana.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\product\\categoryshow.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\product\\categoryshow.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\product\\hots.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\product\\hots.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\areas\\admin\\controllers\\providercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\areas\\admin\\controllers\\providercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\areas\\admin\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\areas\\admin\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\areas\\admin\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\areas\\admin\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\areas\\admin\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\areas\\admin\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\areas\\admin\\views\\user\\show.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\areas\\admin\\views\\user\\show.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\areas\\admin\\views\\user\\userprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\areas\\admin\\views\\user\\userprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\areas\\admin\\views\\usergroups\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\areas\\admin\\views\\usergroups\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\areas\\admin\\controllers\\usergroupscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\areas\\admin\\controllers\\usergroupscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\cart\\tai_khoan_bi_khoa.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\cart\\tai_khoan_bi_khoa.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\controllers\\registerandlogincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\controllers\\registerandlogincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\models\\cardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\models\\cardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\content\\css\\jquery.nivo.slider.pack.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\content\\css\\jquery.nivo.slider.pack.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\cart\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\cart\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\common\\neworder.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\common\\neworder.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\common\\userlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\common\\userlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\common\\mailhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\common\\mailhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\common\\encryptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\common\\encryptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\common\\hascredentialattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\common\\hascredentialattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\shared\\headercart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\shared\\headercart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\product\\sales.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\product\\sales.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\product\\producthot.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\product\\producthot.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\product\\newproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\product\\newproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\registerandlogin\\editcurentuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\registerandlogin\\editcurentuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\registerandlogin\\card.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\registerandlogin\\card.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\product\\showproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\product\\showproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|F:\\WebsiteNoiThat\\websitenoithat\\models\\emailmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\models\\emailmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|f:\\websitenoithat\\websitenoithat\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|F:\\WebsiteNoiThat\\websitenoithat\\image\\tin7.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{0E199E9F-EE11-46AD-B40F-BE68E855CDED}|WebsiteNoiThat\\WebsiteNoiThat.csproj|solutionrelative:websitenoithat\\image\\tin7.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 20,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{a2c8b774-0984-495f-8428-e6140b2d66e0}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Show.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\News\\Show.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\News\\Show.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\News\\Show.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\News\\Show.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T15:36:55.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CateHavana.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Product\\CateHavana.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Product\\CateHavana.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Product\\CateHavana.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Product\\CateHavana.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T15:36:13.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PayBy.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Cart\\PayBy.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Cart\\PayBy.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Cart\\PayBy.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Cart\\PayBy.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T10:56:50.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CategoryShow.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Product\\CategoryShow.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Product\\CategoryShow.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Product\\CategoryShow.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Product\\CategoryShow.cshtml",
+              "ViewState": "AQIAAF0AAAAAAAAAAAAAAA0AAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T11:20:15.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CateKorea.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Product\\CateKorea.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Product\\CateKorea.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Product\\CateKorea.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Product\\CateKorea.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T11:21:03.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DeleteError.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Cart\\DeleteError.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Cart\\DeleteError.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Cart\\DeleteError.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Cart\\DeleteError.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T12:08:08.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HistoryCart.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Cart\\HistoryCart.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Cart\\HistoryCart.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Cart\\HistoryCart.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Cart\\HistoryCart.cshtml",
+              "ViewState": "AQIAADwAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T10:57:11.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Cart\\Success.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Cart\\Success.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Cart\\Success.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Cart\\Success.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACoAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T10:57:00.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AQIAADkAAAAAAAAAAAAAADYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T11:30:55.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DetailProduct.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Product\\DetailProduct.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Product\\DetailProduct.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Product\\DetailProduct.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Product\\DetailProduct.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T11:21:09.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Hots.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Product\\Hots.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Product\\Hots.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Product\\Hots.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Product\\Hots.cshtml",
+              "ViewState": "AQIAACoAAAAAAAAAAAAAAAYAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T11:21:57.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Menu.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\CategoryProduct\\Menu.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\CategoryProduct\\Menu.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\CategoryProduct\\Menu.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\CategoryProduct\\Menu.cshtml",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T11:18:58.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Web.config",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Web.config",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Web.config",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Web.config",
+              "RelativeToolTip": "WebsiteNoiThat\\Web.config",
+              "ViewState": "AQIAAGAAAAAAAAAAAAAAAHMAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-13T01:48:55.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "neworder.html",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Common\\neworder.html",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Common\\neworder.html",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Common\\neworder.html",
+              "RelativeToolTip": "WebsiteNoiThat\\Common\\neworder.html",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-13T11:29:26.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserGroupsController.cs",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Areas\\Admin\\Controllers\\UserGroupsController.cs",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Areas\\Admin\\Controllers\\UserGroupsController.cs",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Areas\\Admin\\Controllers\\UserGroupsController.cs",
+              "RelativeToolTip": "WebsiteNoiThat\\Areas\\Admin\\Controllers\\UserGroupsController.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAYwA0AAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T14:38:06.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Areas\\Admin\\Views\\UserGroups\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Areas\\Admin\\Views\\UserGroups\\Index.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Areas\\Admin\\Views\\UserGroups\\Index.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Areas\\Admin\\Views\\UserGroups\\Index.cshtml",
+              "ViewState": "AQIAABsAAAAAAAAAAAAAABAAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T14:38:22.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Show.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Areas\\Admin\\Views\\User\\Show.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Areas\\Admin\\Views\\User\\Show.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Areas\\Admin\\Views\\User\\Show.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Areas\\Admin\\Views\\User\\Show.cshtml",
+              "ViewState": "AQIAACQAAAAAAAAAAAAAAC0AAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T14:38:46.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Areas\\Admin\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Areas\\Admin\\Controllers\\UserController.cs",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Areas\\Admin\\Controllers\\UserController.cs",
+              "RelativeToolTip": "WebsiteNoiThat\\Areas\\Admin\\Controllers\\UserController.cs",
+              "ViewState": "AQIAAF8AAAAAAAAAAAAswG8AAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T14:42:22.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Areas\\Admin\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Areas\\Admin\\Controllers\\RolesController.cs",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Areas\\Admin\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "WebsiteNoiThat\\Areas\\Admin\\Controllers\\RolesController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T14:42:46.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProviderController.cs",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Areas\\Admin\\Controllers\\ProviderController.cs",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Areas\\Admin\\Controllers\\ProviderController.cs",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Areas\\Admin\\Controllers\\ProviderController.cs",
+              "RelativeToolTip": "WebsiteNoiThat\\Areas\\Admin\\Controllers\\ProviderController.cs",
+              "ViewState": "AQIAAEoAAAAAAAAAAAAswDYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T14:42:57.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "WebsiteNoiThat\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AQIAAMsAAAAAAAAAAAA9wNoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T14:43:12.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RegisterAndLoginController.cs",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Controllers\\RegisterAndLoginController.cs",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Controllers\\RegisterAndLoginController.cs",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Controllers\\RegisterAndLoginController.cs",
+              "RelativeToolTip": "WebsiteNoiThat\\Controllers\\RegisterAndLoginController.cs",
+              "ViewState": "AQIAANcAAAAAAAAAAADgv+MAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T03:01:55.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Users\\Create.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Users\\Create.cshtml",
+              "ViewState": "AQIAAE4AAAAAAAAAAAAAAFkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T13:02:24.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Areas\\Admin\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Areas\\Admin\\Controllers\\ContactController.cs",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Areas\\Admin\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "WebsiteNoiThat\\Areas\\Admin\\Controllers\\ContactController.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAzwBQAAABRAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T13:03:10.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserProfile.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Areas\\Admin\\Views\\User\\UserProfile.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Areas\\Admin\\Views\\User\\UserProfile.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Areas\\Admin\\Views\\User\\UserProfile.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Areas\\Admin\\Views\\User\\UserProfile.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEsAAABlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T14:38:36.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "tai_khoan_bi_khoa.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Cart\\tai_khoan_bi_khoa.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Cart\\tai_khoan_bi_khoa.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Cart\\tai_khoan_bi_khoa.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Cart\\tai_khoan_bi_khoa.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T10:57:08.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T11:26:57.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Encryptor.cs",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Common\\Encryptor.cs",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Common\\Encryptor.cs",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Common\\Encryptor.cs",
+              "RelativeToolTip": "WebsiteNoiThat\\Common\\Encryptor.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:30:27.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Controllers\\CartController.cs",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Controllers\\CartController.cs",
+              "RelativeToolTip": "WebsiteNoiThat\\Controllers\\CartController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAH8AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:32:56.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Controllers\\UsersController.cs",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "WebsiteNoiThat\\Controllers\\UsersController.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAA2wE4AAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:07:53.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "jquery.nivo.slider.pack.js",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Content\\css\\jquery.nivo.slider.pack.js",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Content\\css\\jquery.nivo.slider.pack.js",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Content\\css\\jquery.nivo.slider.pack.js",
+              "RelativeToolTip": "WebsiteNoiThat\\Content\\css\\jquery.nivo.slider.pack.js",
+              "ViewState": "AQIAADQAAAAAAAAAAAAqwDsAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-13T12:15:33.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Users\\Delete.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Users\\Delete.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Users\\Delete.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Users\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T13:02:31.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAABEAAAAAAAAAAAAAAB8AAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T11:26:41.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Models\\CartItem.cs",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Models\\CartItem.cs",
+              "RelativeToolTip": "WebsiteNoiThat\\Models\\CartItem.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:20:13.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CardModel.cs",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Models\\CardModel.cs",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Models\\CardModel.cs",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Models\\CardModel.cs",
+              "RelativeToolTip": "WebsiteNoiThat\\Models\\CardModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:20:17.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Cart\\Error.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Cart\\Error.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Cart\\Error.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Cart\\Error.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T12:08:21.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "HasCredentialAttribute.cs",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Common\\HasCredentialAttribute.cs",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Common\\HasCredentialAttribute.cs",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Common\\HasCredentialAttribute.cs",
+              "RelativeToolTip": "WebsiteNoiThat\\Common\\HasCredentialAttribute.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:30:26.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "MailHelper.cs",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Common\\MailHelper.cs",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Common\\MailHelper.cs",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Common\\MailHelper.cs",
+              "RelativeToolTip": "WebsiteNoiThat\\Common\\MailHelper.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAgwAwAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:20:00.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "HeaderCart.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Shared\\HeaderCart.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Shared\\HeaderCart.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Shared\\HeaderCart.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Shared\\HeaderCart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T11:26:59.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UserLogin.cs",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Common\\UserLogin.cs",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Common\\UserLogin.cs",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Common\\UserLogin.cs",
+              "RelativeToolTip": "WebsiteNoiThat\\Common\\UserLogin.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:21:54.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "EditCurentUser.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\RegisterAndLogin\\EditCurentUser.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\RegisterAndLogin\\EditCurentUser.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\RegisterAndLogin\\EditCurentUser.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\RegisterAndLogin\\EditCurentUser.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T11:20:05.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Sales.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Product\\Sales.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Product\\Sales.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Product\\Sales.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Product\\Sales.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T11:20:11.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "NewProduct.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Product\\NewProduct.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Product\\NewProduct.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Product\\NewProduct.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Product\\NewProduct.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T11:22:00.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Card.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\RegisterAndLogin\\Card.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\RegisterAndLogin\\Card.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\RegisterAndLogin\\Card.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\RegisterAndLogin\\Card.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T11:19:59.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ShowProduct.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Product\\ShowProduct.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Product\\ShowProduct.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Product\\ShowProduct.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Product\\ShowProduct.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T11:19:52.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ProductHot.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Product\\ProductHot.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Product\\ProductHot.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Product\\ProductHot.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Product\\ProductHot.cshtml",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAAAC4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T11:22:04.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Home\\Index.cshtml",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T11:18:48.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Web.config",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Web.config",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Views\\Web.config",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Views\\Web.config",
+              "RelativeToolTip": "WebsiteNoiThat\\Views\\Web.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-13T09:39:38.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "EmailModel.cs",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Models\\EmailModel.cs",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\Models\\EmailModel.cs",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\Models\\EmailModel.cs",
+              "RelativeToolTip": "WebsiteNoiThat\\Models\\EmailModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T01:48:27.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "tin7.jpg - Bitmap [150x112, 24 bit, JPG]",
+              "DocumentMoniker": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\image\\tin7.jpg",
+              "RelativeDocumentMoniker": "WebsiteNoiThat\\image\\tin7.jpg",
+              "ToolTip": "F:\\WebsiteNoiThat\\WebsiteNoiThat\\image\\tin7.jpg - Bitmap [150x112, 24 bit, JPG]",
+              "RelativeToolTip": "WebsiteNoiThat\\image\\tin7.jpg - Bitmap [150x112, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-11-13T01:48:23.787Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
